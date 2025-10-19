@@ -1,0 +1,11 @@
+POST http://localhost:3001/email/subscribe
+Content-Type: application/json
+
+{
+  "email": "tes12@example.com"
+}
+
+###
+
+GET http://localhost:3001/email
+Content-Type: application/json
